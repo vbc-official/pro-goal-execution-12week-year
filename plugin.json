@@ -1,0 +1,17 @@
+{
+  "name": "pro-goal-execution-12week-year",
+  "displayName": "Breaking Annual Goals into High-Accountability 12-Week Year Sprints (Chia nhỏ mục tiêu năm thành các Sprint thực thi 12-Week Year)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/pro-goal-execution-12week-year",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Breaking Annual Goals into High-Accountability 12-Week Year Sprints | Chia nhỏ mục tiêu năm thành các Sprint thực thi 12-Week Year - Chuyển hóa mục tiêu năm mơ hồ thành các chu kỳ thực",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply pro-goal-execution-12week-year (Chia nhỏ mục tiêu năm thành các Sprint thực thi 12-Week Year) to my current task",
+    "Validate inputs and checklist for pro-goal-execution-12week-year"
+  ]
+}
